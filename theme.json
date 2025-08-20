@@ -1,0 +1,33 @@
+{
+  "name": "Custom Theme - Green Orange",
+  "dataColors": [
+    "#E55812",
+    "#95C623",
+    "#002626",
+    "#0E4749",
+    "#EFE7DA"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#000000",
+  "tableAccent": "#95C623",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": {
+          "expression": {
+            "Solid": {
+              "color": "#000000"
+            }
+          }
+        },
+        "background": {
+          "expression": {
+            "Solid": {
+              "color": "#FFFFFF"
+            }
+          }
+        }
+      }
+    }
+  }
+}
